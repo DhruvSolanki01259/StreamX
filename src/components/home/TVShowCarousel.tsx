@@ -83,7 +83,7 @@ const TVShowCarousel = ({ movies }: TrendingCarouselProps) => {
                   <div className="relative aspect-2/3 w-full overflow-hidden rounded-lg bg-zinc-900">
                     <Image
                       src={`${IMAGE_BASE_URL}/w500${movie.poster_path}`}
-                      alt={movie.title}
+                      alt={movie.title ?? "Movie Poster"}
                       fill
                       sizes="(max-width: 640px) 44vw, (max-width: 1024px) 21vw, 16vw"
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
